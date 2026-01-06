@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+     font-family: "Roboto", sans-serif;
+}
+
+.navbar{
+    display: flex;
+    flex-flow: row wrap;
+    height: 100px;
+    background: rgb(219, 188, 130);
+    justify-content: center;
+    align-items: center;
+
+}
+.logo{
+    flex: 20%;
+    text-align: center;
+    margin-left: 10%;
+    text-align: left;
+}
+
+.logo h1{
+    font-family: "Lobster", cursive;
+    color: rgb(70, 140, 10);
+    font-size: 34px;
+}
+
+.menu{
+    flex: 70%;
+    text-align: right;
+    padding: 2opx;
+}
+.menu a{
+    color: rgb(70, 140, 10);
+    text-decoration: none;
+    font-size: 30px;
+    padding: 20px 16px;
+}
+.menu a:hover{
+    color: rgb(70, 90, 50);
+    border-top: 4px solid rgb(70, 140, 10);
+}
+#cont{
+    background: rgb(70, 140, 10);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 5px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#cont:hover{
+    border-top: none;
+    background: rgb(70, 90, 50);
+}
+.cabe{
+    display: flex;
+    flex-flow: row wrap;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+
+}
+.chamada{
+    flex: 40%;
+    margin-left: 10%;
+}
+.chamada p{
+    color: black;
+    text-align: left;
+}
+.reservebtn{
+    display: inline-block;
+    background: rgb(70, 140, 10);
+    padding: 20px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+
+.img-chamada{
+    margin-right: 10%;
+    flex: 40;
+    text-align: center;
+}
+#pimg{
+    max-width: 90%;
+}
+.chamada h2{
+    font-weight: 900;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+    color: rgb(160, 10, 70);
+
+}
+section{
+    display: inline-block;
+    margin-top: 80px;
+    border: 1px solid black;
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align: center;
+    padding: 5%;
+    width: 90%;
+}
+section h2{
+    width: 100%;
+    font-size: 50px;
+    margin: 0;
+    font-family: Lobster, cursive;
+    font-weight: bold;
+}
+.atracoes{
+    display: inline-block;
+    margin-top: 5%;
+
+}
+.card{
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    margin: 1%;
+    border: 1px solid rgb(160, 10, 70);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
